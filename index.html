@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>mon petit astre — Главы I–IV</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="top-bar">
+    <span id="location-label">mon petit astre</span>
+    <div id="top-actions">
+      <button id="btn-mute" class="mini-btn" title="Включить/выключить звук">🔊 Звук</button>
+      <button id="btn-menu-top" class="mini-btn" title="Меню и Чат [C]">💬 Меню [C]</button>
+    </div>
+  </div>
+
+  <div id="game-wrapper">
+    <canvas id="game" width="800" height="600"></canvas>
+  </div>
+
+  <div class="hint">
+    Стрелки / WASD — ходить &nbsp;|&nbsp; Z / Enter — действие &nbsp;|&nbsp; X / Shift — ускорить / назад &nbsp;|&nbsp; C — меню и чат ТГ
+  </div>
+
+  <div id="touch-controls">
+    <div class="dpad">
+      <div></div>
+      <button class="tbtn" data-key="ArrowUp">▲</button>
+      <div></div>
+      <button class="tbtn" data-key="ArrowLeft">◀</button>
+      <div></div>
+      <button class="tbtn" data-key="ArrowRight">▶</button>
+      <div></div>
+      <button class="tbtn" data-key="ArrowDown">▼</button>
+      <div></div>
+    </div>
+    <div class="touch-actions">
+      <button class="tbtn action-small" data-key="KeyC">MENU</button>
+      <button class="tbtn action-round" data-key="KeyX">X</button>
+      <button class="tbtn action-round action-z" data-key="KeyZ">Z</button>
+    </div>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/data_intro.js"></script>
+  <script src="js/data_ch1.js"></script>
+  <script src="js/data_ch2.js"></script>
+  <script src="js/data_ch3.js"></script>
+  <script src="js/data_ch4.js"></script>
+  <script src="js/engine.js"></script>
+</body>
+</html>
